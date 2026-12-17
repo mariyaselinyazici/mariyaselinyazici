@@ -1,21 +1,84 @@
-# Hi, I'm Selin! 👋
 
-Based in Ankara, I am currently an intern at **Türk Telekom Innovation and R&D Directorate**, where I actively focus on self-improvement and technical growth. I am a Software Engineer/Science enthusiast with a solid foundation in core computing concepts, software development, and modern AI frameworks.
+# Hi, I'm Selin! 
 
-## 🚀 Technical Skills & Core Competencies
+**Software Engineering Student | AI & Backend Development | Software Architecture**
 
-- **Programming & Web Engineering:** Java (OOP), Python, Web Design & Development (HTML5, CSS3, JavaScript)
-- **Data Systems & Infrastructure:** Database Management Systems ata(DBMS), SQL, Relational Dbase Design
-- **Core Computer Science:** Computer Architecture, Data Structures & Algorithms
-- **Artificial Intelligence & NLP:** Large Language Models (LLMs), Transformers (Hugging Face), PyTorch, Explainable AI (XAI / SHAP), Sentiment Analysis
-- **Software Engineering & Tools:** Object-Oriented Analysis and Design (OOAD), Clean Code Principles, Software Architecture, Git/GitHub
+I'm a Software Engineering student at TED University, 
+based in Ankara, Türkiye.
 
-## 📂 Internship Project
+My interests include Artificial Intelligence, Explainable AI, 
+backend development, distributed systems, and scalable 
+software architectures.
 
-- **[LLM-Sentiment-Attention-Analysis](./LLM-Sentiment-Attention-Analysis):** An Explainable AI (XAI) project performing sentiment analysis using Large Language Models and visualizing word-level model decisions/attention scores using SHAP.
+I enjoy building software solutions that combine strong 
+engineering principles with modern AI technologies.
 
-## 🛠️ Personal Development Projects (Collaboration Series)
+##  Professional Experience
 
-- **[TelekomSystem](./TelekomSystem):** A Java-based customer and tariff management system simulating corporate backend architecture and core OOP principles.
-- **[Upcoming-Project-2](./Upcoming-Project-2):** Advanced project 2 in development (Coming Soon).
-- **[Upcoming-Project-3](./Upcoming-Project-3):** Advanced project 3 in development (Coming Soon).
+**Türk Telekom — Innovation & R&D Directorate**  
+Software Engineering Intern | June – July 2026
+
+- Worked on Explainable AI (XAI) and Natural Language Processing.
+- Developed a sentiment analysis and model explainability project 
+  using DistilBERT and Transformer models.
+- Explored attention visualization and model interpretability.
+- Developed a web interface to present model analysis results.
+
+## Technical Skills
+
+| Category | Technologies & Concepts |
+|---|---|
+| Programming | Java, Python, JavaScript, MIPS Assembly |
+| Web Development | HTML5, CSS3, REST APIs, WebSockets |
+| Artificial Intelligence | NLP, LLMs, PyTorch, Hugging Face, Transformers, XAI, SHAP |
+| Software Architecture | Microservices, Event-Driven Architecture, Pub/Sub, Layered Architecture |
+| Database Systems | SQL, DBMS, Relational Database Design |
+| Software Engineering | OOP, OOAD, Clean Code, Software Testing, Validation & Verification, Agile, Scrum |
+| Tools & Platforms | Git, GitHub, Postman, VS Code, Eclipse, Jupyter, Google Colab |
+| Cloud Concepts | Microsoft Azure, Cloud-based Microservices |
+| Computer Science | Data Structures, Algorithms, Computer Architecture |
+
+## Selected Projects
+
+### Explainable AI — DistilBERT Attention Analysis
+An NLP project focused on sentiment analysis, attention 
+visualization, and model interpretability.
+
+**Technologies:** Python, PyTorch, Hugging Face, Transformers
+
+### Stock Market Pub/Sub System
+An event-driven stock market application based on the 
+Publish-Subscribe architectural pattern.
+
+**My contributions:** REST API, WebSocket Gateway, User Interface
+
+### E-Commerce Cart Notification System
+A software architecture project featuring cart operations, 
+asynchronous notifications, and layered system design.
+
+**My contributions:** API Layer, Integration, API Testing
+
+### TelekomSystem
+A Java-based customer and tariff management system 
+demonstrating object-oriented programming and backend 
+design principles.
+
+**Technologies:** Java, OOP
+
+## Education
+
+**TED University**  
+B.Sc. in Software Engineering
+
+## Currently Exploring
+
+- AI-powered software applications
+- Distributed systems and microservices
+- Scalable backend architectures
+- Cloud computing
+- Software quality and system design
+
+## Connect with Me
+
+Open to collaboration, innovative projects, and professional 
+opportunities in software engineering and artificial intelligence.
